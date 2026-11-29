@@ -1,16 +1,16 @@
 ### Hey there 👋
 
-I'm Anshu, a vibe coder who cares deeply about pixel-perfect frontends and UI/UX design.
+I'm Anshu, a vibe coder who cares deeply about pixel-perfect UI/UX design and automation.
 
 I use AI to write the complex logic, so I can focus on what I do best: designing attractive, smooth, and interactive user interfaces.
 
 My main stack revolves around modern web tech (React, TypeScript, Tailwind) and local AI (Python, Ollama). My favorite tools are Cursor, Claude, and my terminal.
 
-Take a look at my pinned repos to see my latest builds. 
+Take a look at my repos to see my latest builds and experiments.
 
 Most of my code is written in a flow state, but the end result is always aesthetic. 
 
-Want to collab with my projects? Drop a message!
+Want to collaborate on a project? Drop a message!
 
 ---
 
@@ -49,6 +49,6 @@ Want to collab with my projects? Drop a message!
 
 **Fun Facts:**
 * I believe if the UI doesn't look good, the code isn't finished.
-* I prefer running local LLMs offline to power my apps.
-* I spend way too much time finding the perfect podcast moments.
-* Hobbies: Vibe coding, UI/UX design, tinkering with AI agents.
+* If a task takes more than 3 clicks, I've probably built an AI agent to automate it.
+* I prefer running local LLMs offline to power my apps for ultimate privacy.
+* Hobbies: Vibe coding, obsessing over micro-interactions, and automating the boring stuff.
